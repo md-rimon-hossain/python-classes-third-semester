@@ -1,14 +1,17 @@
+# fibo_module.py
+def fibonacci(n):
 
-def fibonacci():
     a = 0
     b = 1
     
-    for i in range(10):
+    for i in range(n):
+     
         print(a)
         c = a + b
         a = b
         b = c
-        
+    
+
     
     
     

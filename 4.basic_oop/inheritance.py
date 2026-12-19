@@ -13,8 +13,6 @@ class Bike(Car):
     def start(self):
         print(self.name,"started")
         
-        
-        
 car1 = Car("BMW 1")
 bike1 = Bike("R15 1")
 print(car1.start())

@@ -1,4 +1,0 @@
-KPI
-API
-LPI
-TPI
